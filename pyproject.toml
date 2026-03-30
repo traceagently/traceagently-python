@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "traceagently"
+version = "0.1.0"
+description = "Real-time observability for AI agents. See every thought, tool call, and error — live."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "TraceAgently", email = "hello@traceagently.com" }
+]
+keywords = ["ai", "agents", "observability", "tracing", "llm", "langchain", "openai"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "httpx>=0.24.0",
+]
+
+[project.urls]
+Homepage = "https://traceagently.com"
+Documentation = "https://traceagently.com/docs"
+Repository = "https://github.com/traceagently/sdk-python"
+Issues = "https://github.com/traceagently/sdk-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["traceagently"]
